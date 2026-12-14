@@ -86,15 +86,15 @@ main {
   color: white;
   letter-spacing: 1px;
   text-shadow:
-        2px 2px 0 #000,
-        -2px -2px 0 #000,
-        2px -2px 0 #000,
-        -2px 2px 0 #000,
-        0 2px 0 #000,
-        2px 0 0 #000,
-        0 -2px 0 #000,
-        -2px 0 0 #000,
-        2px 2px 5px #000;
+    2px 2px 0 #000,
+    -2px -2px 0 #000,
+    2px -2px 0 #000,
+    -2px 2px 0 #000,
+    0 2px 0 #000,
+    2px 0 0 #000,
+    0 -2px 0 #000,
+    -2px 0 0 #000,
+    2px 2px 5px #000;
 }
 
 .bottom {
@@ -103,4 +103,32 @@ main {
 
 .top {
   top: 0;
+}
+
+.countBtn {
+  background-color: black;
+  color: #D5D4D8;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 30px;
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  background-color: #172554;
+  padding: 2rem;
+  margin: 0;
+  color: white;
+}
+
+.windowTrackerButton {
+  border: none;
+  border-radius: 5px;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+h1 {
+  text-align: center;
 }
